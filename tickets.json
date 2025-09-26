@@ -1,0 +1,345 @@
+[
+  {
+    "session_id": "campus_session",
+    "message": "Hi",
+    "lang": "nl",
+    "time": "2025-09-09T19:39:52.311387",
+    "status": "pending"
+  },
+  {
+    "session_id": "campus_session",
+    "message": "name",
+    "lang": "tl",
+    "time": "2025-09-09T19:40:22.506888",
+    "status": "pending"
+  },
+  {
+    "session_id": "campus_session",
+    "message": "education",
+    "lang": "en",
+    "time": "2025-09-09T19:40:39.330675",
+    "status": "pending"
+  },
+  {
+    "session_id": "campus_session",
+    "message": "Hi",
+    "lang": "nl",
+    "time": "2025-09-09T19:46:35.077093",
+    "status": "pending"
+  },
+  {
+    "session_id": "campus_session",
+    "message": "moral of the story",
+    "lang": "en",
+    "time": "2025-09-09T19:48:42.566210",
+    "status": "pending"
+  },
+  {
+    "session_id": "campus_session",
+    "message": "kanmanipriya",
+    "lang": "tl",
+    "time": "2025-09-09T19:48:59.079887",
+    "status": "pending"
+  },
+  {
+    "session_id": "campus_session",
+    "message": "ancient tree",
+    "lang": "fr",
+    "time": "2025-09-09T19:49:45.490927",
+    "status": "pending"
+  },
+  {
+    "session_id": "campus_session",
+    "message": "Magic",
+    "lang": "tl",
+    "time": "2025-09-09T19:51:41.601852",
+    "status": "pending"
+  },
+  {
+    "session_id": "campus_session",
+    "message": "internship experience",
+    "lang": "en",
+    "time": "2025-09-09T19:53:10.979600",
+    "status": "pending"
+  },
+  {
+    "session_id": "campus_session",
+    "message": "hidden streams",
+    "lang": "nl",
+    "time": "2025-09-09T19:54:04.576817",
+    "status": "pending"
+  },
+  {
+    "session_id": "campus_session",
+    "message": "Name of the story",
+    "lang": "en",
+    "time": "2025-09-10T03:56:29.390384",
+    "status": "pending"
+  },
+  {
+    "session_id": "campus_session",
+    "message": "தமிழ்",
+    "lang": "ta",
+    "time": "2025-09-10T03:58:00.189660",
+    "status": "pending"
+  },
+  {
+    "session_id": "campus_session",
+    "message": "எதிர்வினை என்றால் என்ன?",
+    "lang": "ta",
+    "time": "2025-09-10T03:58:52.057215",
+    "status": "pending"
+  },
+  {
+    "session_id": "campus_session",
+    "message": "virtual dom",
+    "lang": "pt",
+    "time": "2025-09-10T04:02:23.455941",
+    "status": "pending"
+  },
+  {
+    "session_id": "campus_session",
+    "message": "virtual dom",
+    "lang": "pt",
+    "time": "2025-09-10T04:08:13.334947",
+    "status": "pending"
+  },
+  {
+    "session_id": "campus_session",
+    "message": "salary",
+    "lang": "tl",
+    "time": "2025-09-10T04:28:17.770827",
+    "status": "pending"
+  },
+  {
+    "session_id": "campus_session",
+    "message": "when the college start",
+    "lang": "en",
+    "time": "2025-09-10T04:29:02.220179",
+    "status": "pending"
+  },
+  {
+    "session_id": "campus_session",
+    "message": "hook",
+    "lang": "af",
+    "time": "2025-09-10T04:39:07.297566",
+    "status": "pending"
+  },
+  {
+    "session_id": "campus_session",
+    "message": "What are the admission requirements for B.Tech?",
+    "lang": "en",
+    "time": "2025-09-10T04:40:47.272906",
+    "status": "pending"
+  },
+  {
+    "session_id": "campus_session",
+    "message": "How to apply for MBA program?",
+    "lang": "en",
+    "time": "2025-09-10T04:41:11.364006",
+    "status": "pending"
+  },
+  {
+    "session_id": "campus_session",
+    "message": "What is the fee structure for engineering?",
+    "lang": "en",
+    "time": "2025-09-10T04:41:27.332957",
+    "status": "pending"
+  },
+  {
+    "session_id": "campus_session",
+    "message": "with answer",
+    "lang": "en",
+    "time": "2025-09-10T04:47:32.225112",
+    "status": "pending"
+  },
+  {
+    "session_id": "campus_session",
+    "message": "middle ware",
+    "lang": "so",
+    "time": "2025-09-10T04:48:42.255480",
+    "status": "pending"
+  },
+  {
+    "session_id": "campus_session",
+    "message": "cheat sheet",
+    "lang": "en",
+    "time": "2025-09-10T04:49:09.552063",
+    "status": "pending"
+  },
+  {
+    "session_id": "campus_session",
+    "message": "hostel fee",
+    "lang": "nl",
+    "time": "2025-09-10T04:56:10.756176",
+    "status": "pending"
+  },
+  {
+    "session_id": "campus_session",
+    "message": "story",
+    "lang": "sk",
+    "time": "2025-09-10T04:56:31.612156",
+    "status": "pending"
+  },
+  {
+    "session_id": "campus_session",
+    "message": "hostel fee",
+    "lang": "nl",
+    "time": "2025-09-10T05:02:18.890250",
+    "status": "pending"
+  },
+  {
+    "session_id": "campus_session",
+    "message": "fees",
+    "lang": "nl",
+    "time": "2025-09-10T05:03:11.263285",
+    "status": "pending"
+  },
+  {
+    "session_id": "campus_session",
+    "message": "hostel fees",
+    "lang": "nl",
+    "time": "2025-09-10T05:30:17.917075",
+    "status": "pending"
+  },
+  {
+    "session_id": "campus_session",
+    "message": "hostel fee",
+    "lang": "nl",
+    "time": "2025-09-10T05:48:59.531004+00:00",
+    "status": "pending"
+  },
+  {
+    "session_id": "campus_session",
+    "message": "calender",
+    "lang": "es",
+    "time": "2025-09-10T05:49:19.645630+00:00",
+    "status": "pending"
+  },
+  {
+    "session_id": "campus_session",
+    "message": "title",
+    "lang": "en",
+    "time": "2025-09-10T05:51:59.998534+00:00",
+    "status": "pending"
+  },
+  {
+    "session_id": "campus_session",
+    "message": "software oragnization",
+    "lang": "en",
+    "time": "2025-09-10T05:53:45.899860+00:00",
+    "status": "pending"
+  },
+  {
+    "session_id": "campus_session",
+    "message": "proposed solution",
+    "lang": "en",
+    "time": "2025-09-10T05:54:10.646358+00:00",
+    "status": "pending"
+  },
+  {
+    "session_id": "campus_session",
+    "message": "sih title",
+    "lang": "en",
+    "time": "2025-09-10T05:54:55.035242+00:00",
+    "status": "pending"
+  },
+  {
+    "session_id": "campus_session",
+    "message": "Data flow",
+    "lang": "en",
+    "time": "2025-09-10T05:55:56.228549+00:00",
+    "status": "pending"
+  },
+  {
+    "session_id": "campus_session",
+    "message": "primister of india",
+    "lang": "en",
+    "time": "2025-09-10T05:57:39.765569+00:00",
+    "status": "pending"
+  },
+  {
+    "session_id": "campus_session",
+    "message": "good morning",
+    "lang": "hr",
+    "time": "2025-09-10T06:06:52.317953+00:00",
+    "status": "pending"
+  },
+  {
+    "session_id": "campus_session",
+    "message": "One-Stop Personalized Career & Education Advisor",
+    "lang": "en",
+    "time": "2025-09-10T07:06:08.202393+00:00",
+    "status": "pending"
+  },
+  {
+    "session_id": "campus_session",
+    "message": "hi",
+    "lang": "sw",
+    "time": "2025-09-10T07:06:19.635332+00:00",
+    "status": "pending"
+  },
+  {
+    "session_id": "campus_session",
+    "message": "Academic Programs",
+    "lang": "pt",
+    "time": "2025-09-10T07:12:11.205876+00:00",
+    "status": "pending"
+  },
+  {
+    "session_id": "campus_session",
+    "message": "collge location",
+    "lang": "it",
+    "time": "2025-09-10T08:15:49.191323+00:00",
+    "status": "pending"
+  },
+  {
+    "session_id": "campus_session",
+    "message": "location",
+    "lang": "en",
+    "time": "2025-09-10T08:15:59.164957+00:00",
+    "status": "pending"
+  },
+  {
+    "session_id": "campus_session",
+    "message": "nirf",
+    "lang": "cy",
+    "time": "2025-09-10T09:07:47.329641+00:00",
+    "status": "pending"
+  },
+  {
+    "session_id": "campus_session",
+    "message": "NIRF",
+    "lang": "vi",
+    "time": "2025-09-10T09:08:02.091601+00:00",
+    "status": "pending"
+  },
+  {
+    "session_id": "campus_session",
+    "message": "NIRF ranking",
+    "lang": "lt",
+    "time": "2025-09-10T09:08:10.720619+00:00",
+    "status": "pending"
+  },
+  {
+    "session_id": "campus_session",
+    "message": "total strength",
+    "lang": "en",
+    "time": "2025-09-10T09:11:23.474043+00:00",
+    "status": "pending"
+  },
+  {
+    "session_id": "campus_session",
+    "message": "react",
+    "lang": "ro",
+    "time": "2025-09-10T09:34:45.120881+00:00",
+    "status": "pending"
+  },
+  {
+    "session_id": "campus_session",
+    "message": "Hod",
+    "lang": "nl",
+    "time": "2025-09-10T10:07:29.376404+00:00",
+    "status": "pending"
+  }
+]

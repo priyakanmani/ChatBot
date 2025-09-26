@@ -1,0 +1,30 @@
+# === Node.js ===
+node_modules/
+
+# === Environment Variables ===
+.env
+
+# === Python Virtual Environment ===
+venv/
+venv/Lib/site-packages/
+ENV/
+env/
+.venv/
+
+# === Python Cache ===
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# === Build & Distribution ===
+*.egg-info/
+dist/
+build/
+
+# === Logs ===
+*.log
+
+# === OS Files ===
+.DS_Store
+Thumbs.db
